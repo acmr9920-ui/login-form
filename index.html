@@ -1,270 +1,112 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Registration Form</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      font-family: Arial, sans-serif;
-      background: #f0f2f5;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
-      padding: 20px;
-    }
-
-    .form-container {
-      background: #ffffff;
-      padding: 2rem;
-      border-radius: 10px;
-      box-shadow: 0 4px 16px rgba(0,0,0,0.1);
-      width: 100%;
-      max-width: 500px;
-    }
-
-    h2 {
-      text-align: center;
-      margin-bottom: 1.5rem;
-      color: #333;
-      font-size: 22px;
-    }
-
-    .form-group {
-      margin-bottom: 16px;
-    }
-
-    label {
-      display: block;
-      font-size: 14px;
-      font-weight: bold;
-      color: #555;
-      margin-bottom: 6px;
-    }
-
-    input[type="text"],
-    input[type="email"],
-    input[type="tel"],
-    input[type="password"],
-    select,
-    textarea {
-      width: 100%;
-      padding: 10px 14px;
-      border: 1px solid #ccc;
-      border-radius: 6px;
-      font-size: 14px;
-      color: #333;
-      outline: none;
-      transition: border-color 0.2s;
-    }
-
-    input:focus, select:focus, textarea:focus {
-      border-color: #7F77DD;
-    }
-
-    textarea {
-      resize: vertical;
-      height: 100px;
-    }
-
-    .form-row {
-      display: flex;
-      gap: 12px;
-    }
-
-    .form-row .form-group {
-      flex: 1;
-    }
-
-    .radio-group {
-      display: flex;
-      gap: 20px;
-      flex-wrap: wrap;
-      margin-top: 6px;
-    }
-
-    .radio-group label {
-      font-weight: normal;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      cursor: pointer;
-    }
-
-    .checkbox-group {
-      display: flex;
-      align-items: flex-start;
-      gap: 8px;
-    }
-
-    .checkbox-group input {
-      margin-top: 3px;
-    }
-
-    .checkbox-group label {
-      font-weight: normal;
-      font-size: 13px;
-      color: #666;
-    }
-
-    .checkbox-group label a {
-      color: #7F77DD;
-      text-decoration: none;
-    }
-
-    hr {
-      border: none;
-      border-top: 1px solid #eee;
-      margin: 20px 0;
-    }
-
-    .btn-submit {
-      width: 100%;
-      padding: 12px;
-      background: #7F77DD;
-      color: white;
-      border: none;
-      border-radius: 6px;
-      font-size: 15px;
-      font-weight: bold;
-      cursor: pointer;
-      transition: background 0.2s;
-    }
-
-    .btn-submit:hover {
-      background: #534AB7;
-    }
-
-    .success-msg {
-      display: none;
-      text-align: center;
-      padding: 1.5rem;
-      color: #1D9E75;
-      font-size: 16px;
-      font-weight: bold;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/style.css" />
 </head>
+
 <body>
+    <!DOCTYPE html>
+    <html lang="en">
 
-<div class="form-container">
-  <h2>Registration Form</h2>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Shabnam Kaneez</title>
 
-  <div id="form-body">
-    <!-- Name -->
-    <div class="form-row">
-      <div class="form-group">
-        <label for="fname">First Name *</label>
-        <input type="text" id="fname" placeholder="Ali" />
-      </div>
-      <div class="form-group">
-        <label for="lname">Last Name *</label>
-        <input type="text" id="lname" placeholder="Khan" />
-      </div>
-    </div>
+    </head>
 
-    <!-- Email -->
-    <div class="form-group">
-      <label for="email">Email Address *</label>
-      <input type="email" id="email" placeholder="you@example.com" />
-    </div>
+    <body>
 
-    <!-- Phone -->
-    <div class="form-group">
-      <label for="phone">Phone Number</label>
-      <input type="tel" id="phone" placeholder="+92 300 1234567" />
-    </div>
+        <!-- HEADER -->
+        <header class="header" id="header">
+            <div class="header-inner">
+                <div class="logo">
+                    <img src="images/logo.jpg" alt="Logo" class="logo-img" />
+                    <span class="logo-text">Shabnam <span class="accent">Kaneez</span></span>
+                </div>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+      <span></span><span></span><span></span>
+    </button>
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link">Home</a></li>
+                        <li><a href="#services" class="nav-link">Services</a></li>
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
 
-    <!-- Password -->
-    <div class="form-group">
-      <label for="password">Password *</label>
-      <input type="password" id="password" placeholder="Enter password" />
-    </div>
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="hero-eyebrow">Welcome to My Website</p>
+                <h1 class="hero-title">Creative <span class="accent">Design</span> & Digital Solutions</h1>
+                <p class="hero-sub">We build beautiful, fast, and responsive websites that help your business grow online.</p>
+                <a href="#services" class="btn">Explore Services</a>
+            </div>
+        </section>
 
-    <!-- Gender -->
-    <div class="form-group">
-      <label>Gender</label>
-      <div class="radio-group">
-        <label><input type="radio" name="gender" value="male" /> Male</label>
-        <label><input type="radio" name="gender" value="female" /> Female</label>
-        <label><input type="radio" name="gender" value="other" /> Other</label>
-      </div>
-    </div>
+        <!-- SERVICES -->
+        <section class="section dark" id="services">
+            <div class="container">
+                <h2 class="sec-title">Our Services</h2>
+                <p class="sec-text">We offer a wide range of digital services to help your business succeed online.</p>
+                <div class="cards">
+                    <div class="card">
+                        <div class="card-icon">🌐</div>
+                        <h3>Web Development</h3>
+                        <p>We build fast, responsive websites using the latest HTML, CSS, and JavaScript technologies.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">📱</div>
+                        <h3>UI/UX Design</h3>
+                        <p>Beautiful and user-friendly designs that create an amazing experience for your visitors.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">📢</div>
+                        <h3>Digital Marketing</h3>
+                        <p>Grow your online presence with SEO, social media, and content marketing strategies.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    <!-- Country -->
-    <div class="form-group">
-      <label for="country">Country *</label>
-      <select id="country">
-        <option value="" disabled selected>Select your country</option>
-        <option>Pakistan</option>
-        <option>India</option>
-        <option>United States</option>
-        <option>United Kingdom</option>
-        <option>UAE</option>
-        <option>Other</option>
-      </select>
-    </div>
+        <!-- ABOUT -->
+        <section class="section" id="about">
+            <div class="container">
+                <h2 class="sec-title">About Me</h2>
+                <p class="sec-text">I am a passionate web developer and author dedicated to creating quality content and digital experiences. With expertise in web development and self-publishing, I help people grow online.</p>
+                <a href="#contact" class="btn btn-out">Get In Touch</a>
+            </div>
+        </section>
 
-    <!-- Message -->
-    <div class="form-group">
-      <label for="message">Message (Optional)</label>
-      <textarea id="message" placeholder="Write something..."></textarea>
-    </div>
+        <!-- CONTACT -->
+        <section class="section dark" id="contact">
+            <div class="container">
+                <h2 class="sec-title">Contact Us</h2>
+                <p class="sec-text">Have a question or project in mind? Send us a message!</p>
+                <form class="contact-form" onsubmit="submitForm(event)">
+                    <input type="text" id="name" placeholder="Your Name" required/>
+                    <input type="email" id="email" placeholder="Your Email" required/>
+                    <textarea rows="5" id="message" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+                <p id="form-msg" class="form-msg"></p>
+            </div>
+        </section>
 
-    <hr />
+        <!-- FOOTER -->
+        <footer class="footer">
+            <p>&copy; 2025 Shabnam Kaneez. All Rights Reserved.</p>
+        </footer>
 
-    <!-- Terms -->
-    <div class="form-group checkbox-group">
-      <input type="checkbox" id="terms" />
-      <label for="terms">I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a>.</label>
-    </div>
+        <script src="../js/script.js"></script>
+    </body>
 
-    <!-- Submit -->
-    <button class="btn-submit" onclick="submitForm()">Submit</button>
-  </div>
-
-  <div class="success-msg" id="success-msg">
-    ✅ Form submitted successfully! Thank you.
-  </div>
-</div>
-
-<script>
-  function submitForm() {
-    const fname = document.getElementById('fname').value.trim();
-    const lname = document.getElementById('lname').value.trim();
-    const email = document.getElementById('email').value.trim();
-    const password = document.getElementById('password').value.trim();
-    const country = document.getElementById('country').value;
-    const terms = document.getElementById('terms').checked;
-
-    if (!fname || !lname) {
-      alert('Please enter your first and last name.');
-      return;
-    }
-    if (!email || !email.includes('@')) {
-      alert('Please enter a valid email address.');
-      return;
-    }
-    if (!password) {
-      alert('Please enter a password.');
-      return;
-    }
-    if (!country) {
-      alert('Please select your country.');
-      return;
-    }
-    if (!terms) {
-      alert('Please agree to the Terms & Conditions.');
-      return;
-    }
-
-    document.getElementById('form-body').style.display = 'none';
-    document.getElementById('success-msg').style.display = 'block';
-  }
-</script>
-
-</body>
-</html>
+    </html>
